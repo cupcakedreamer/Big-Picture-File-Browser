@@ -20,8 +20,8 @@ h1 span{display:block;color:#56e5fa}
 p,dd,figcaption,footer{color:#c1d2e2}figcaption{font-size:.87rem;margin-top:.6em}
 figure img{width:100%;display:block;border-radius:12px;border:1px solid #49728f;box-shadow:0 18px 50px #0006}
 .tag{color:#75e7f9;letter-spacing:.1em;font-size:.84rem;font-weight:700;text-transform:uppercase}
-.links{margin-top:1.55rem;flex-wrap:wrap;gap:1.2em}
-.primary{background:#5ee6ff;color:#071423;padding:.72em 1em;border-radius:.45em;font-weight:750;text-decoration:none}
+.links{margin-top:1.55rem;flex-wrap:wrap;gap:.65em}
+.links .primary{width:100%;text-align:center}.primary{background:#5ee6ff;color:#071423;padding:.72em 1em;border-radius:.45em;font-weight:750;text-decoration:none}
 .primary:hover{background:#acf5ff;color:#071423}
 section{border-top:1px solid #324253;padding:2.4rem 0;display:grid;grid-template-columns:4fr 6fr;gap:4%}
 h2{font-size:1.8rem;line-height:1.2;letter-spacing:-.03em}
@@ -38,16 +38,17 @@ footer{border-top:1px solid #324253;border-bottom:0;font-size:.9em;flex-wrap:wra
 <p class="tag">SteamOS · Linux x64 · Windows</p>
 <h1>Big Picture <span>File Browser</span></h1>
 <p>Manage files with your controller. Open a PDF, unpack a mod, or move screenshots to a USB drive without leaving Gaming Mode.</p>
-<div class="links"><a class="primary" href="https://github.com/cupcakedreamer/Big-Picture-File-Browser#build-from-source">Build from source</a><a href="#controls">Controls ↓</a></div>
+<div class="links"><a class="primary" href="https://github.com/cupcakedreamer/Big-Picture-File-Browser/releases/download/v0.1.0/BigPictureFiles-Deck.tar.gz">Download SteamOS / Linux x64</a><a class="primary" href="https://github.com/cupcakedreamer/Big-Picture-File-Browser/releases/download/v0.1.0/BigPictureFiles-Windows-x64.zip">Download Windows x64</a><a href="https://github.com/cupcakedreamer/Big-Picture-File-Browser/releases/tag/v0.1.0">v0.1.0 · Checksums</a><a href="#controls">Controls ↓</a></div>
 </div>
 <figure><a href="browser.png"><img src="browser.png" width="1280" height="800" style="height:auto" alt="Windows preview showing a controller-selected Downloads folder, quick access locations, and button hints"></a><figcaption>Windows preview at handheld resolution. Select the image to enlarge it.</figcaption></figure>
 </div>
 <section id="controls"><h2>Pick up a controller</h2>
 <dl><dt>D-pad</dt><dd>Browse folders and side panels</dd><dt>A / B</dt><dd>Open or go back</dd><dt>X / Y</dt><dd>Select items or show file actions</dd><dt>Menu</dt><dd>Paste, create folders, or open Settings</dd><dt>R3</dt><dd>Cycle text size from 100% to 132%</dd></dl>
 </section>
+<section><h2>Windows setup</h2><div><p>Extract the entire ZIP, open the Windows folder and run <strong>Big Picture File Browser.exe</strong>. Keep the folder together. This portable build is unsigned.</p></div></section>
 <section><h2>SteamOS setup</h2><div>
 <p>Steam Deck is the only SteamOS hardware tested so far. Other SteamOS devices are unverified.</p>
-<p>After building, extract the Linux archive in Desktop Mode. Add the executable to Steam as a non-Steam game and select the Gamepad template. Leave forced Proton compatibility off.</p>
+<p>Extract the Linux archive in Desktop Mode. Add the executable to Steam as a non-Steam game and select the Gamepad template. Leave forced Proton compatibility off.</p>
 <p><a href="https://github.com/cupcakedreamer/Big-Picture-File-Browser/blob/main/START%20HERE.txt">Read the full setup guide ↗</a></p>
 </div></section>
 <section><h2>Make it easier to read</h2><div><p>Turn on high contrast in Settings. At the largest text size the details pane folds away to leave more room for filenames. Press A to preview the selected file.</p></div></section>
