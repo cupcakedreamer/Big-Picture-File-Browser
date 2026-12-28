@@ -17,7 +17,13 @@ A full-screen file manager for **SteamOS, Windows, and Linux x64**. Browse folde
 
 [Controller guide and SteamOS setup](START%20HERE.txt) · [Report a problem](https://github.com/cupcakedreamer/Big-Picture-File-Browser/issues)
 
-This repository contains source code. GitHub's **Download ZIP** is a source archive. Build the app as described below before following the setup guide.
+**Portable downloads · v0.1.0**
+
+- [SteamOS / Linux x64 (.tar.gz)](https://github.com/cupcakedreamer/Big-Picture-File-Browser/releases/download/v0.1.0/BigPictureFiles-Deck.tar.gz)
+- [Windows x64 (.zip)](https://github.com/cupcakedreamer/Big-Picture-File-Browser/releases/download/v0.1.0/BigPictureFiles-Windows-x64.zip)
+- [Release notes and checksums](https://github.com/cupcakedreamer/Big-Picture-File-Browser/releases/tag/v0.1.0) · [Steam artwork](steam-artwork)
+
+Extract the complete archive. No build tools are needed. GitHub’s Code → Download ZIP contains source files only.
 
 ### SteamOS and Linux x64
 
@@ -25,7 +31,7 @@ Extract the built **BigPictureFiles-Deck.tar.gz** on a Linux filesystem. Keep th
 
 ### Windows x64
 
-Run **Big Picture File Browser.exe** from the complete portable Windows folder. The local build is unsigned. Use a controller or the arrow keys, Enter, Backspace, Escape, Space for selection, F2 for actions, F5 to refresh, and F11 for full screen.
+Run **Big Picture File Browser.exe** from the complete portable Windows folder. The Windows build is unsigned. Use a controller or the arrow keys, Enter, Backspace, Escape, Space for selection, F2 for actions, F5 to refresh, and F11 for full screen.
 
 ## Build from source
 
