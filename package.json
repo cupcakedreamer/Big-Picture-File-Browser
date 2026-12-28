@@ -1,0 +1,1 @@
+{"name":"big-picture-file-browser-dev","private":true,"version":"0.1.0","scripts":{"start":"electron app","test":"node --test test.cjs","smoke":"node smoke.cjs","package":"python package.py"},"devDependencies":{"electron":"45.8.2","playwright":"1.66.1"}}

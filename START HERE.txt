@@ -1,0 +1,85 @@
+BIG PICTURE FILE BROWSER    /    STEAMOS
+Test build    0.1.0
+Steam Deck is the only SteamOS hardware tested so far.
+
+ONE-TIME SETUP
+
+1. On the Deck choose STEAM > Power > Switch to Desktop.
+
+2. In Dolphin, copy BigPictureFiles-Deck.tar.gz to Home. Leave the archive intact until it is on the Deck.
+
+3. In Home, right-click the archive and choose Extract > Extract Here.
+   Open the new BigPictureFiles folder.
+
+4. Right-click the file named Big Picture File Browser and choose
+   Add to Steam. If that action isn't available, open desktop Steam,
+   select Add a Game > Add a Non-Steam Game > Browse, then select
+   the same file. Use All Files if needed.
+
+   It has no file extension. Keep the folder together.
+   This is a native Linux app. Leave forced Proton compatibility off.
+
+5. Return to Gaming Mode. Open Library > Non-Steam.
+   Select Big Picture File Browser. Use the Gamepad controller template.
+   Launch it. Press a D-pad direction to wake the controller.
+
+TEXT INPUT
+
+When launched through Steam, text fields request the Steam keyboard.
+If it does not appear, tap Use built-in keyboard, press F2 or use the D-pad.
+Your text stays in the field. Outside Steam the local keyboard works offline.
+
+MAKE IT EASIER TO READ
+
+Click the right stick (R3) to cycle 100%, 115% and 132% text.
+Menu > Settings also offers high contrast. Settings are saved.
+At 132% the details pane folds away. Press A to preview files.
+
+CONTROLS
+
+D-pad / left stick   Browse. Left opens Places. Right returns.
+A                    Open folder, view file or confirm
+B                    Cancel, clear selection or go up one folder
+X                    Select or deselect items
+Y                    Actions for a file or selection
+Menu (three lines)   Folder tools, Paste, Settings, Quit
+View (two squares)   Search here and in subfolders
+LB / RB              Back or forward through folder history
+LT / RT              Page through long lists
+R3                   Text size
+
+For copying, choose Y > Copy, go to the destination, then Menu > Paste.
+For moving, choose Cut to move instead. Existing names are protected.
+If moving between drives, keep both connected until copying finishes.
+Test with spare files first. To delete, use Move to Trash and confirm.
+Trash and external apps depend on services available in your OS.
+If an operation fails, check both locations before retrying.
+
+ON-SCREEN KEYBOARD
+
+A types a key. X erases. Y adds a space. LB/RB move the cursor.
+Menu accepts the entry. B cancels. Use #+= for extra symbols.
+
+VIEWERS
+
+For images, D-pad Left/Right changes the picture. LB/RB zoom. Right stick scrolls. X resets zoom.
+PDF pages use LT/RT. In audio and video, A plays or pauses,
+Left/Right seek and Up/Down change volume. B closes the viewer.
+Media support depends on the codec. Press A to list archive contents.
+Press Y there to extract, or choose Y > Extract into new folder from the file list.
+Photos.tar.gz creates Photos next to the archive, then Photos (1), Photos (2), etc.
+ZIP, 7z, RAR, TAR, .Z and more work offline.
+Encrypted ZIP, RAR and 7z files prompt for a password. LT toggles Save Password?
+Saving requires OS secure storage. Settings can forget all archive passwords.
+Encrypted RAR and 7z have a 256 MiB input and expanded size limit. Links are unsupported.
+Y > Extract creates a new folder. Text previews show the first 1 MiB.
+
+TROUBLESHOOTING
+
+If it won't start, check that you extracted the folder onto the internal
+drive and are launching the file inside it. In Dolphin, right-click
+that file > Properties > Permissions and verify it is executable.
+For new drives, use Menu > Refresh after the OS has mounted the drive.
+To locate hidden folders such as .local, enable Hidden files in Settings.
+Desktop Steam setup help
+https://help.steampowered.com/en/faqs/view/671A-4453-E8D2-323C

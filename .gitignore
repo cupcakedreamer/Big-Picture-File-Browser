@@ -1,0 +1,12 @@
+build/
+node_modules/
+release/
+*.log
+screenshots/
+deck-check/
+drive-check.cjs
+.env
+.env.*
+*.pem
+*.key
+archive-passwords/
